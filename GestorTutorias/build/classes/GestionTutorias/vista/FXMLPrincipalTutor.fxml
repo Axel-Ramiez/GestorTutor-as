@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="GestionTutorias.controlador.FXMLPrincipalTutorController">
+   <children>
+      <Pane prefHeight="94.0" prefWidth="600.0" style="-fx-background-color: #25A794;">
+         <children>
+            <ImageView fitHeight="85.0" fitWidth="110.0" layoutX="24.0" layoutY="3.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../gestortutorias/recurso/flor-azul%20-%20copia-Photoroom.png" />
+               </image>
+            </ImageView>
+            <Label layoutX="109.0" layoutY="37.0" prefHeight="31.0" prefWidth="266.0" text="Universidad Veracruzana">
+               <font>
+                  <Font name="System Bold" size="21.0" />
+               </font>
+            </Label>
+            <Label fx:id="lbNombre" layoutX="411.0" layoutY="60.0" text="nombre" textAlignment="CENTER" wrapText="true" />
+         </children></Pane>
+      <Button layoutX="246.0" layoutY="137.0" mnemonicParsing="false" onAction="#clicRegistrarTutoria" prefHeight="76.0" prefWidth="109.0" text="Registrar Tutoria" textAlignment="CENTER" wrapText="true" />
+      <Button layoutX="392.0" layoutY="137.0" mnemonicParsing="false" onAction="#clicReporteTutoria" prefHeight="76.0" prefWidth="109.0" text="Reporte de Tutoria" textAlignment="CENTER" wrapText="true" />
+      <Button layoutX="101.0" layoutY="137.0" mnemonicParsing="false" onAction="#clicAsistenciaTutorado" prefHeight="76.0" prefWidth="109.0" text="Tutorados" textAlignment="CENTER" wrapText="true" />
+      <Button layoutX="101.0" layoutY="258.0" mnemonicParsing="false" onAction="#clicProblematicas" prefHeight="76.0" prefWidth="109.0" text="Problematicas" textAlignment="CENTER" wrapText="true" />
+      <Button layoutX="462.0" layoutY="361.0" mnemonicParsing="false" onAction="#clicSalir" text="Salir" />
+      <Pane layoutY="94.0" prefHeight="306.0" prefWidth="61.0" style="-fx-background-color: #D9D9D9;" />
+      <Pane layoutX="539.0" layoutY="94.0" prefHeight="306.0" prefWidth="61.0" style="-fx-background-color: #D9D9D9;" />
+   </children>
+</AnchorPane>

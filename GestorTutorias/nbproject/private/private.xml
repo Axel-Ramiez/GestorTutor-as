@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/vista/FXMLInicioSesion.fxml</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/controlador/FXMLInicioSesionController.java</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/controlador/FXMLPrincipalTutorController.java</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/utilidades/Utilidades.java</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/controlador/FXMLPrincipalCoordinadorController.java</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/gestortutorias/GestorTutorias.java</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/modelo/dao/UsuarioDAO.java</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/dominio/AutenticacionImp.java</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/modelo/dao/AutenticacionDAO.java</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/modelo/pojo/Horario.java</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/modelo/pojo/Usuario.java</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/modelo/dao/HorarioDAO.java</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/dominio/HorarioImp.java</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/vista/FXMLHorarios.fxml</file>
+            <file>file:/C:/Users/raxel/Documents/NetBeansProjects/GestorTutorias/src/GestionTutorias/controlador/FXMLHorariosController.java</file>
+        </group>
+    </open-files>
+</project-private>
